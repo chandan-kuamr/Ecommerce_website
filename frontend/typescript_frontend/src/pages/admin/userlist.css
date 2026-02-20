@@ -1,0 +1,24 @@
+.admin-table {
+  width: 100%;
+  border-collapse: collapse; 
+}
+ 
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border: none; 
+}
+
+.admin-table thead tr {
+  background-color: #f4f6f8;
+}
+
+.admin-table thead tr:hover {
+  background-color: #e7dcd8dd; /* hover effect */
+  cursor: pointer;
+}
+
+/* Optional: body row hover (recommended) */
+.admin-table tbody tr:hover {
+  background-color: #f1f3f5;
+}

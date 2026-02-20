@@ -1,0 +1,77 @@
+.admin-sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #1e1e2f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu a {
+  color: rgb(238, 236, 236);
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+  
+}
+
+.menu a:hover {
+  background-color: #33334d;
+}
+
+/* .logout-btn {
+  margin-top: auto;
+  background-color: #e74c3c;
+  border: none;
+  color: rgb(80, 40, 40);
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+} */
+ .button{
+ margin-top: 10px;
+ text-align: left;
+ padding: 10px;
+ border-radius: 6px;
+ /* padding:  8px  ; */
+ /* padding-left: -40px; */
+   background-color: #1e1e2f;
+    color: rgb(238, 236, 236);
+    font-family:'Times New Roman', Times, serif ;
+    font-size: 16px;
+    border: #1e1e2f;
+
+
+ 
+ }
+ .button:hover {
+  background-color: #33334d;
+}
+
+
+
+/* //admin layout css */
+.admin-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f5f6fa;
+  overflow-x: hidden;
+}
