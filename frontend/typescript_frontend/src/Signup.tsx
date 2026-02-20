@@ -83,7 +83,7 @@ const Signup = () => {
       onSubmit={handleSubmit}
     >
       <Form className="body">
-        <h2 style={{ textAlign: "center" }}>Signup / Register</h2>
+        <h2 style={{ textAlign: "center" }}>Signup / Register dsdfsd</h2>
 
         <Field name="name" placeholder="Name" />
         <ErrorMessage name="name" component="div" className="error" />
